@@ -13,6 +13,7 @@ const servidor = http.createServer((req, res) => {
                 <h1>¡Hola Mundo!</h1>
                 <p>Mi primera aplicación web con Docker.</p>
                 <p>Desplegada automáticamente con GitHub Actions.</p>
+                <p>Jeremi Aquino - 20251182</p>
             </body>
         </html>
     `);
